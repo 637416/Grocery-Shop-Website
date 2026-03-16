@@ -1,0 +1,124 @@
+.filter-section {
+  background-color: var(--text-light);
+  border-radius: 10px;
+  margin-bottom: 20px;
+  overflow: hidden;
+  box-shadow: 0 6px 18px rgba(31,41,55,0.06);
+  border: 1px solid var(--color-muted);
+}
+
+.filter-toggle {
+  width: 100%;
+  padding: 0.75rem 1rem;
+  background-color: var(--color-primary);
+  color: var(--text-light);
+  border: none;
+  cursor: pointer;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  transition: all var(--transition);
+  font-size: 0.875rem;
+  height: 48px;
+}
+
+.filter-section.compact {
+  max-width: 1100px;
+  margin: 0 auto 20px auto;
+}
+
+.filter-toggle:hover {
+  background-color: var(--color-primary);
+}
+
+.filter-content {
+  padding: 1rem;
+  animation: slideDown 0.35s cubic-bezier(.2,.9,.3,1);
+}
+
+@keyframes slideDown {
+  from {
+    opacity: 0;
+    transform: translateY(-10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.filter-group {
+  margin-bottom: 1rem;
+}
+
+.filter-actions {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+}
+
+.filter-label {
+  display: block;
+  font-weight: bold;
+  color: var(--text-dark);
+  margin-bottom: 8px;
+  font-size: 0.95rem;
+}
+
+.filter-input {
+  border: 1px solid var(--color-gray-300);
+  border-radius: var(--radius-md);
+  padding: 0.5rem 0.75rem;
+  font-size: 0.875rem;
+  height: 38px;
+}
+
+.filter-input:focus {
+  border-color: var(--color-primary);
+  box-shadow: 0 4px 18px rgba(22, 163, 74, 0.12);
+}
+
+.price-inputs {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+
+.price-separator {
+  color: rgba(31, 41, 55, 0.6);
+}
+
+.range-input {
+  flex: 1;
+}
+
+.reset-btn {
+  color: var(--color-accent);
+  border-color: var(--color-accent);
+}
+
+.reset-btn:hover {
+  background-color: var(--color-accent);
+  color: var(--text-light);
+}
+
+@media (max-width: 768px) {
+  .filter-toggle {
+    padding: 0.625rem 0.75rem;
+    font-size: 0.8125rem;
+    height: 44px;
+  }
+
+  .filter-content {
+    padding: 0.75rem;
+  }
+}
+
+/* small animation for the toggle icon */
+.filter-toggle svg {
+  transition: transform 0.25s ease;
+}
+.filter-toggle[aria-expanded="false"] svg {
+  transform: rotate(-90deg);
+}

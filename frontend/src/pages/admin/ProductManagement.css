@@ -1,0 +1,68 @@
+.product-management {
+  background-color: #f8f9fa;
+  min-height: calc(100vh - 200px);
+}
+
+.table-responsive {
+  background-color: white;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  overflow: hidden;
+}
+
+.products-table {
+  margin-bottom: 0;
+}
+
+.products-table thead th {
+  background-color: #16A34A;
+  color: white;
+  font-weight: bold;
+  border: none;
+  padding: 15px;
+}
+
+.products-table tbody td {
+  color: #5a5a5a;
+  padding: 12px 15px;
+  vertical-align: middle;
+}
+
+.products-table tbody tr:hover {
+  background-color: #f8f9fa;
+}
+
+.product-name-cell {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  font-weight: 500;
+}
+
+.product-name-cell img {
+  width: 40px;
+  height: 40px;
+  object-fit: cover;
+  border-radius: 4px;
+}
+
+.price-cell {
+  font-weight: bold;
+  color: #16A34A;
+}
+
+@media (max-width: 768px) {
+  .products-table {
+    font-size: 0.85rem;
+  }
+
+  .products-table thead th,
+  .products-table tbody td {
+    padding: 8px;
+  }
+
+  .product-name-cell {
+    flex-direction: column;
+    gap: 5px;
+  }
+}

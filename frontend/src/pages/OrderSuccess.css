@@ -1,0 +1,99 @@
+.order-success-container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: calc(100vh - 200px);
+  padding: 20px 0;
+}
+
+.success-content {
+  text-align: center;
+  background-color: white;
+  padding: 50px;
+  border-radius: 10px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+.success-icon {
+  font-size: 5rem;
+  color: #16A34A;
+  margin-bottom: 20px;
+  animation: scaleIn 0.5s ease;
+}
+
+@keyframes scaleIn {
+  from {
+    opacity: 0;
+    transform: scale(0.8);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+.success-content h1 {
+  color: #1F2937;
+  font-weight: bold;
+  margin-bottom: 15px;
+  font-size: 2rem;
+}
+
+.order-id {
+  color: rgba(31, 41, 55, 0.65);
+  font-size: 1.1rem;
+  margin-bottom: 25px;
+}
+
+.order-id strong {
+  color: #16A34A;
+}
+
+.success-message {
+  background-color: #F0FDF4;
+  border: 2px solid #16A34A;
+  border-radius: 8px;
+  padding: 20px;
+  margin-bottom: 30px;
+}
+
+.success-message p {
+  color: #1F2937;
+  margin: 10px 0;
+}
+
+.action-buttons {
+  display: flex;
+  gap: 15px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.action-buttons .btn {
+  min-width: 200px;
+  padding: 12px 30px;
+  font-weight: bold;
+  font-size: 1.1rem;
+}
+
+@media (max-width: 768px) {
+  .success-content {
+    padding: 30px 20px;
+  }
+
+  .success-icon {
+    font-size: 3rem;
+  }
+
+  .success-content h1 {
+    font-size: 1.5rem;
+  }
+
+  .action-buttons {
+    flex-direction: column;
+  }
+
+  .action-buttons .btn {
+    width: 100%;
+  }
+}

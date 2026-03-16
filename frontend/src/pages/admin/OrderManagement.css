@@ -1,0 +1,64 @@
+.order-management {
+  background-color: #f8f9fa;
+  min-height: calc(100vh - 200px);
+}
+
+.table-responsive {
+  background-color: white;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  overflow: hidden;
+}
+
+.orders-table {
+  margin-bottom: 0;
+}
+
+.orders-table thead th {
+  background-color: #16A34A;
+  color: white;
+  font-weight: bold;
+  border: none;
+  padding: 15px;
+}
+
+.orders-table tbody td {
+  color: #5a5a5a;
+  padding: 12px 15px;
+  vertical-align: middle;
+}
+
+.orders-table tbody tr:hover {
+  background-color: #f8f9fa;
+}
+
+.order-id {
+  font-family: monospace;
+  font-weight: bold;
+  color: #16A34A;
+}
+
+.customer-info {
+  font-weight: 500;
+}
+
+.amount-cell {
+  font-weight: bold;
+  color: #16A34A;
+  font-size: 1.1rem;
+}
+
+@media (max-width: 768px) {
+  .orders-table {
+    font-size: 0.85rem;
+  }
+
+  .orders-table thead th,
+  .orders-table tbody td {
+    padding: 8px;
+  }
+
+  .customer-info {
+    font-size: 0.9rem;
+  }
+}
